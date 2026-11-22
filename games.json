@@ -95,5 +95,11 @@
   { "name": "Duck Life 5", "img": "https://cdn.jsdelivr.net/gh/freebuisness/covers@main/238.png", "category": "casual", "url": "/g/ducklife5.html" },
   { "name": "Ages of Conflict", "img": "https://cdn.jsdelivr.net/gh/freebuisness/covers@main/444.png", "category": "casual", "url": "/g/aoc.html" },
   { "name": "The Man From The Window", "img": "https://cdn.jsdelivr.net/gh/freebuisness/covers@main/459.png", "category": "horror", "url": "/g/tmftw.html" },
-  { "name": "The Man From The Window 2", "img": "https://cdn.jsdelivr.net/gh/wasm-rip/wasmrip@main/img/The_Man_from_the_Window_2_29.webp", "category": "horror", "url": "/g/tmftw2.html" }
+  { "name": "The Man From The Window 2", "img": "https://cdn.jsdelivr.net/gh/wasm-rip/wasmrip@main/img/The_Man_from_the_Window_2_29.webp", "category": "horror", "url": "/g/tmftw2.html" },
+  { "name": "Rocket Soccer Derby", "img": "assets/rocket-soccer-derby-logo.png", "category": "racing", "url": "/g/rocket-league.html" },
+  { "name": "Stickman Climb", "img": "assets/stickman-climb-logo.png", "category": "platformer", "url": "/g/stickman-climb.html" },
+  { "name": "Tunnel Rush", "img": "https://cdn.jsdelivr.net/gh/freebuisness/covers@main/206.png", "category": "arcade", "url": "/g/tunnel-rush.html" },
+  { "name": "OvO 3D", "img": "https://cdn.jsdelivr.net/gh/freebuisness/covers@main/3.png", "category": "platformer", "url": "/g/ovo-3d.html" },
+  { "name": "Funny Shooter 2", "img": "assets/funney-shooter-2.png", "category": "shooter", "url": "/g/funny-shooter-2.html" },
+  { "name": "Whack Your Boss", "img": "assets/whack-your-boss.png", "category": "casual", "url": "/g/whack-your-boss.html" }
 ]

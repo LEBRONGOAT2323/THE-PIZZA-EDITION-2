@@ -2386,5 +2386,107 @@
   "creator": "The Man From the Window 2 was created by Zed_Technician and ported by dudeluther1232.",
   "creatorLinks": [{ "name": "Zed_Technician", "url": "https://zed-technician.itch.io/" }, { "name": "dudeluther1232 (wasm.rip)", "url": "https://wasm.rip/" }],
   "devices": "The Man From the Window 2 runs in your browser on desktop. Mobile support depends on the embedded version and how well its controls translate to touch devices, so it can vary between phones, tablets and computers."
+},
+"Rocket Soccer Derby": {
+  "tags": ["Racing"],
+  "intro": [
+    "Rocket Soccer Derby is car soccer with a demolition derby twist. You drive a rocket-powered car around an arena and smash a giant ball into the other team's goal, while the cars in the middle of the pitch take real damage, so every collision matters. You can score with precise hits, but you also have to survive the scrum.",
+    "You can jump into a quick match or enter the league, where winning earns money and cogs to upgrade your car, and the harder leagues lead up to a trophy. The browser version is credited to No Pressure Studios, and a mobile version with online 3 vs 3 matches is published by Rabbit Mountain."
+  ],
+  "howTo": "Don't chase the ball in a straight line. Get in position first, then use your boost to hit it hard in the direction of the goal. Protect your car, since a damaged one handles worse, and use the jump to get over opponents. Spend your early winnings on upgrades that improve speed and handling.",
+  "controls": "Desktop: In most versions, use WASD to drive, Left Shift for nitro, Space to jump and F to change the camera. Touch screens: use the on-screen controls.",
+  "unblockedTitle": "Play Rocket Soccer Derby unblocked",
+  "similar": [
+    {"name": "Soccer Random", "why": "is a chaotic two-player soccer game with unpredictable physics."},
+    {"name": "Basket Random", "why": "uses the same kind of one-button physics for basketball."},
+    {"name": "Drift Hunters", "why": "is a driving game built around handling and car upgrades."}
+  ],
+  "creator": "Rocket Soccer Derby was created by No Pressure Studios. The mobile app is published by Rabbit Mountain.",
+  "devices": "Rocket Soccer Derby runs in your browser on desktop and also supports touch controls on phones and tablets. A mobile app is available too."
+},
+"Stickman Climb": {
+  "tags": ["Platformer"],
+  "intro": [
+    "Stickman Climb is a physics platformer where you play a stickman stuck in a box with a pickaxe. You can't walk or jump normally, so you swing the pickaxe to pull, push and fling yourself up each level and over the obstacles toward the flag at the top. It has a similar feel to Getting Over It with Bennett Foddy.",
+    "Checkpoints save your progress along the way, and you can unlock new colors, vehicles and weapons to change how your stickman looks. It was made by No Pressure Studios and released on Poki in December 2020. The sequels add a local two-player mode."
+  ],
+  "howTo": "Slow down and learn how the pickaxe moves before you try big swings. Short, controlled swings work better than wild ones, and you can use momentum to carry yourself over gaps. If you fall, look at where you lost control instead of repeating the same swing, and use checkpoints to protect your progress.",
+  "controls": "Desktop: Use the left and right arrow keys to swing your pickaxe. Touch screens: use the on-screen controls.",
+  "unblockedTitle": "Play Stickman Climb unblocked",
+  "similar": [
+    {"name": "Stickman Hook", "why": "is another stickman game built around swinging and timing."},
+    {"name": "OvO", "why": "is a stickman parkour platformer built around precise movement."},
+    {"name": "Level Devil", "why": "is a platformer where learning from failure is the whole game."}
+  ],
+  "creator": "Stickman Climb was created by No Pressure Studios.",
+  "devices": "Stickman Climb runs in your browser on desktop, phones and tablets, with touch controls on mobile."
+},
+"Tunnel Rush": {
+  "tags": ["Arcade"],
+  "intro": [
+    "Tunnel Rush is a fast reaction game set inside a 3D tunnel. You rush forward through a colorful, twisting course and steer left and right to avoid the obstacles and geometric shapes in your way. One hit ends the run, so everything depends on how quickly you can read what is coming.",
+    "Instead of running forever, the game is split into 100 levels that alternate between tunnels you travel inside and ones you travel around the outside of. You can choose a harder difficulty for bigger rewards, or race a friend on the same keyboard. Tunnel Rush was made by Deer Cat Games, an independent studio from London."
+  ],
+  "howTo": "Look far ahead and pick your path early, since the tunnel gets faster as you go and last-second moves rarely work. Make small corrections instead of big swerves, and stay calm when the tunnel starts to rotate. If you play with a friend, you both face the same obstacles, so the winner is the one who reads the tunnel better.",
+  "controls": "Desktop: Player 1 uses the left and right arrow keys, and Player 2 uses A and D. Touch screens: tap and hold the left or right side of the screen.",
+  "unblockedTitle": "Play Tunnel Rush unblocked",
+  "similar": [
+    {"name": "Subway Surfers", "why": "tests the same forward-reading reflexes in an endless runner."},
+    {"name": "Slope", "why": "is a neon downhill game where speed keeps climbing."},
+    {"name": "Space Waves", "why": "is a neon one-input game built around precision."}
+  ],
+  "creator": "Tunnel Rush was created by Deer Cat Games.",
+  "devices": "Tunnel Rush runs in your browser on desktop, phones and tablets, with touch controls on mobile."
+},
+"OvO 3D": {
+  "tags": ["Platformer"],
+  "intro": [
+    "OvO 3D continues the OvO platformer series, a fast-paced parkour game where you control a stickman and race to the exit of each level. You run, jump, slide, dive and wall-jump past spikes, saws and other traps, and every level asks you to use momentum and timing to get through.",
+    "This entry is much bigger than the first game. It is split into themed dimensions, each with its own look, new obstacles and tougher movement challenges, and there are around 80 new levels with secrets and shortcuts to find. Each section unlocks new skins for your character. The OvO series was made by Dedra Games."
+  ],
+  "howTo": "Learn the level before you try to go fast, then replay it to improve your speed. Use wall-jumps to keep your height, and restart quickly when a section goes wrong so you can practice it. Look around for shortcuts and secret paths in each dimension, since they can save a lot of time.",
+  "controls": "Desktop: Use the arrow keys or WASD to move, and Up or W to jump. The keys can usually be changed in the game's options. Touch screens: use the on-screen controls.",
+  "unblockedTitle": "Play OvO 3D unblocked",
+  "similar": [
+    {"name": "OvO", "why": "is the original game that started the series."},
+    {"name": "Run 3", "why": "is a momentum platformer built around reading the route ahead."},
+    {"name": "Level Devil", "why": "is a platformer that tricks you until you learn its rules."}
+  ],
+  "creator": "The OvO series was created by Dedra Games.",
+  "devices": "OvO 3D runs in your browser on desktop. Mobile support depends on the embedded version and how well its controls translate to touch devices, so performance can vary."
+},
+"Funny Shooter 2": {
+  "tags": ["Shooting"],
+  "intro": [
+    "Funny Shooter 2 is a cartoonish first-person shooter where you fight hordes of absurd, goofy enemies. You blast them with a growing arsenal of weapons, earn gold for every kill, and spend it in the shop on new guns and upgrades that make the next fight easier.",
+    "The game is endless, with new enemies appearing every few levels and boss fights along the way, and achievement milestones give extra gold. It has a lot of variety in its weapons, grenades and silly enemy designs, which keeps the mayhem fresh. It was made by GoGoMan and released in 2022."
+  ],
+  "howTo": "Keep moving instead of standing still, and use cover when enemies group up. Save your grenades for crowds and bosses, and reload when you have a gap instead of in the middle of a fight. Spend your gold on better weapons first, then on upgrades for the ones you use most.",
+  "controls": "Desktop: WASD to move, mouse to aim and shoot, Shift to run, R to reload and G to throw a grenade. Press 1 to 7 or use the mouse wheel to switch weapons, T to inspect your weapon, and Tab to pause. Touch screens: use the on-screen controls.",
+  "unblockedTitle": "Play Funny Shooter 2 unblocked",
+  "similar": [
+    {"name": "Super Hot", "why": "is a first-person shooter built around careful planning."},
+    {"name": "1v1 Lol", "why": "is a fast third-person shooter built around quick decisions."},
+    {"name": "Gunspin", "why": "is a shooter where recoil is the main mechanic."}
+  ],
+  "creator": "Funny Shooter 2 was created by GoGoMan.",
+  "devices": "Funny Shooter 2 runs in your browser on desktop and also has Android and iOS apps. It is best on a computer with a mouse and keyboard."
+},
+"Whack Your Boss": {
+  "tags": ["Casual"],
+  "intro": [
+    "Whack Your Boss is a darkly funny point-and-click game from the Flash era. You're in an office, your boss is standing there, and every object around the room can be used in an over-the-top cartoon way to take him down. The goal is simply to find all of the different ways to do it.",
+    "Gameplay is just exploration. You move the cursor over the scene to find hotspots such as staplers, keyboards, monitors, coffee mugs, fire extinguishers and paper shredders, click them to see what happens, and keep going until you have found every reaction. The humor is cartoonish and exaggerated, and it is not meant for younger players."
+  ],
+  "howTo": "Take your time and move the cursor over every object in the room, since some of the reactions are hidden in places you wouldn't expect. Try different objects in a different order, and keep a list of what you have found so you can see what is missing.",
+  "controls": "Desktop: Move the mouse over objects and click to interact. Touch screens: tap objects in the scene.",
+  "unblockedTitle": "Play Whack Your Boss unblocked",
+  "similar": [
+    {"name": "wbwwb", "why": "is another short game where clicking changes what happens."},
+    {"name": "Murder", "why": "is another story-driven game built around choices."},
+    {"name": "Sausage Flip", "why": "is a silly casual game built around trying again."}
+  ],
+  "creator": "Whack Your Boss is a classic Flash-era game, and some sources credit Doodie.com as its original creator.",
+  "devices": "Whack Your Boss runs in your browser on desktop and supports touch controls on some phones and tablets. Because it is based on an older Flash game, how it plays can vary between devices."
 }
 }

@@ -32,6 +32,7 @@ Pizza Edition 2 hosts browser versions of games made by many developers. This fi
 | FNAF 3 | Scott Cawthon |
 | FNAF 4 | Scott Cawthon |
 | Fruit Ninja | Halfbrick Studios |
+| Funny Shooter 2 | GoGoMan |
 | Geometry Dash | RobTop Games |
 | Granny | DVloper |
 | Granny 2 | DVloper |
@@ -44,12 +45,14 @@ Pizza Edition 2 hosts browser versions of games made by many developers. This fi
 | Moto X3M | MadPuffers |
 | Neon Warp | LEBRONGOAT2323 |
 | OvO | Dedra Games |
+| OvO 3D | Dedra Games |
 | Paper.io 2 | Voodoo |
 | Pixel Panic | Want-to-beAcoder1556, with development and testing by LEBRONGOAT2323 |
 | Polytrack | Kodub |
 | Red Ball 4 | FDG (the description also names Yohoho Games; see notes) |
 | Retro Bowl | New Star Games |
 | Retro Bowl College | New Star Games |
+| Rocket Soccer Derby | No Pressure Studios |
 | Run 3 | Joseph Cloutier |
 | Sister Location | Scott Cawthon |
 | Slither.io | Steve Howse |
@@ -59,6 +62,7 @@ Pizza Edition 2 hosts browser versions of games made by many developers. This fi
 | Snow Rider 3D | Lagged |
 | Soccer Random | RHM Interactive |
 | Stacktris | Fancade |
+| Stickman Climb | No Pressure Studios |
 | Stickman Hook | Madbox |
 | Subway Surfers | SYBO |
 | Super Hot | SUPERHOT Team (Piotr Iwanicki) |
@@ -67,6 +71,7 @@ Pizza Edition 2 hosts browser versions of games made by many developers. This fi
 | The Man From the Window 2 | Zed_Technician; ported by dudeluther1232 (retired wasm.rip member) |
 | Tomb of the Mask | Playgendary |
 | TrollPulse | LEBRONGOAT2323 |
+| Tunnel Rush | Deer Cat Games |
 | Volley Random | RHM Interactive |
 | We Become What We Behold (wbwwb) | Nicky Case |
 
@@ -95,6 +100,7 @@ Pizza Edition 2 hosts browser versions of games made by many developers. This fi
 | Space Waves | No creator listed |
 | Stick Fighter | No creator listed |
 | Tiny Fishing | No creator listed |
+| Whack Your Boss | Classic Flash-era game; some sources credit Doodie.com, but this is not confirmed |
 
 ## Notes
 
