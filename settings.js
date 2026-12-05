@@ -1,14 +1,22 @@
 (function () {
     'use strict';
 
+   
     const LINKS = [
-        { label: 'All games',     note: 'Back to the home page',      url: 'index.html' },
-        { label: 'Categories',    note: 'Browse games by type',       url: 'categories.html' },
-        { label: 'GitHub',        note: 'Source code for this site',  url: 'https://github.com/LEBRONGOAT2323/THE-PIZZA-EDITION-2', external: true },
-        { label: 'Pizza Edition 2',     note: 'Same site, different link',   url: 'https://pizza-edition-2.onrender.com', external: true },
-        { label: 'UNBLEEKED',     note: 'Partner site',               url: 'https://unbleeked2.netlify.app/g.html', external: true },
-        { label: 'Game credits',  note: 'Who made each game',         url: 'https://github.com/LEBRONGOAT2323/THE-PIZZA-EDITION-2/blob/main/CREDITS.md', external: true }
+        { label: 'All games',                 note: 'Back to the home page',      url: 'index.html' },
+        { label: 'Categories',                note: 'Browse games by type',       url: 'categories.html' },
+        { label: 'GitHub',                    note: 'Source code for this site',  url: 'https://github.com/LEBRONGOAT2323/THE-PIZZA-EDITION-2', external: true },
+        { label: 'Pizza Edition 2 (Netlify)', note: 'Same site, different link',  url: 'https://pizza-edition-2.netlify.app', external: true },
+        { label: 'Pizza Edition 2 (Render)',  note: 'Same site, different link',  url: 'https://pizza-edition-2.onrender.com', external: true },
+        { label: 'UNBLEEKED',                 note: 'Partner site',               url: 'https://unbleeked2.netlify.app/g.html', external: true },
+        { label: 'Game credits',              note: 'Who made each game',         url: 'https://github.com/LEBRONGOAT2323/THE-PIZZA-EDITION-2/blob/main/CREDITS.md', external: true }
     ];
+
+    const VISIBLE_LINKS = LINKS.filter(l => {
+        if (!l.external) return true;
+        try { return new URL(l.url).hostname !== location.hostname; }
+        catch (e) { return true; }
+    });
 
     const CLASSROOM_LOGO = 'data:image/svg+xml,' + encodeURIComponent(
         '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">' +
@@ -60,7 +68,6 @@
     }
 
     // ---------- Tab cloak ----------
-    // app.js rewrites document.title on game/category pages, so a watcher re-applies the cloak.
     let titleWatcher = null;
 
     function applyCloak() {
@@ -71,7 +78,6 @@
         setTitle();
 
         if (S.cloakIcon) {
-            // Check the icon actually loads; if not, use the fallback so the tab never ends up blank.
             const setIcon = href => {
                 document.querySelectorAll('link[rel~="icon"], link[rel="apple-touch-icon"]').forEach(l => l.remove());
                 const link = document.createElement('link');
@@ -96,7 +102,7 @@
         S.cloakIcon = '';
         S.cloakFallback = '';
         save();
-        location.reload();   // easiest way to restore the real title and icon
+        location.reload();   
     }
 
     function openAboutBlank() {
@@ -133,15 +139,14 @@
         const url = cleanUrl(S.panicUrl);
         if (!url) return;
         e.preventDefault();
-        location.replace(url);
+        try { window.top.location.replace(url); } catch (err) { location.replace(url); }  
     }
 
-    // Games run in an iframe and swallow key presses, so also listen inside same-origin frames.
     function hookFrames(doc) {
         doc = doc || document;
         doc.querySelectorAll('iframe').forEach(f => {
             let inner = null;
-            try { inner = f.contentWindow.document; } catch (e) { return; }   // cross-origin: can't listen
+            try { inner = f.contentWindow.document; } catch (e) { return; }  
             if (!inner) return;
             if (!inner.__pzPanic) {
                 inner.__pzPanic = true;
@@ -149,9 +154,9 @@
             }
             if (!f.dataset.pzPanic) {
                 f.dataset.pzPanic = '1';
-                f.addEventListener('load', () => hookFrames(doc));   // frame navigated: hook the new document
+                f.addEventListener('load', () => hookFrames(doc)); 
             }
-            hookFrames(inner);   // games often nest another iframe inside their page
+            hookFrames(inner);   
         });
     }
 
@@ -257,14 +262,13 @@
     }
 
     function build() {
-        // Remove the old account button and drawer
+    
         ['accountScrim', 'accountSidebar'].forEach(id => { const el = $(id); if (el) el.remove(); });
 
         const style = document.createElement('style');
         style.textContent = CSS;
         document.head.appendChild(style);
 
-        // Gear button takes the place of the profile button
         const btn = document.createElement('button');
         btn.id = 'settingsNavBtn';
         btn.type = 'button';
@@ -335,7 +339,7 @@
             <section class="st-sec">
                 <h3>Links</h3>
                 <ul class="st-links">
-                    ${LINKS.map(l => `
+                    ${VISIBLE_LINKS.map(l => `
                         <li><a href="${esc(l.url)}" ${l.external ? 'target="_blank" rel="noopener noreferrer"' : ''}>
                             <span><b>${esc(l.label)}</b><small>${esc(l.note || '')}</small></span>${l.external ? EXT : ''}
                         </a></li>`).join('')}
