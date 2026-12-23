@@ -44,7 +44,7 @@
 
           (async () => {
             try {
-              const targetFile = "play.svg"; 
+              const targetFile = "play.html"; 
               const response = await fetch(`${targetFile}?t=${Date.now()}`);
               const html = await response.text();
               
